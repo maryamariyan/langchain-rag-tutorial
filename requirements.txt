@@ -1,0 +1,22 @@
+# LangChain core dependencies
+langchain==0.3.27
+langchain-community==0.3.31
+langchain-core==0.3.79
+
+# Google Gemini integration
+langchain-google-genai
+
+# Embeddings and Vector Store
+sentence-transformers==5.1.2
+faiss-cpu==1.13.0
+
+# Additional ML dependencies
+torch==2.8.0
+transformers==4.57.1
+
+# Utilities
+python-dotenv==1.2.1
+numpy==2.0.2
+
+# Optional: For better performance
+tiktoken

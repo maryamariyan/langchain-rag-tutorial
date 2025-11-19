@@ -1,0 +1,282 @@
+[
+  {
+    "product_id": "P001",
+    "name": "Vegan Protein Powder - Chocolate",
+    "category": "Sports Nutrition",
+    "brand": "PlantFuel",
+    "price": 29.99,
+    "key_health_benefits": ["Muscle Recovery", "Energy", "Plant-Based Nutrition"],
+    "dietary_attributes": ["Vegan", "Gluten-Free", "Low Carb", "Soy-Free"],
+    "description": "Premium plant-based protein blend with 25g protein per serving. Made from pea, rice, and hemp proteins. Perfect for post-workout recovery and sustained energy throughout the day.",
+    "ingredients": "Pea Protein Isolate, Brown Rice Protein, Hemp Protein, Natural Chocolate Flavor, Stevia, MCT Oil",
+    "serving_size": "1 scoop (30g)",
+    "servings_per_container": 30,
+    "customer_reviews": [
+      {
+        "rating": 5,
+        "review": "I'm training for my first marathon and this has been a game-changer! Gives me sustained energy without the heavy feeling. Love that it's low carb and vegan. Mix it with almond milk post-run and I feel amazing.",
+        "use_case": "Marathon Training"
+      },
+      {
+        "rating": 5,
+        "review": "Best vegan protein I've tried. No bloating, great for energy levels during long training sessions. The chocolate flavor is actually good!",
+        "use_case": "Endurance Training"
+      },
+      {
+        "rating": 4,
+        "review": "Solid protein powder for vegans. Helps with recovery after my runs. Only downside is it's a bit pricey, but worth it for the quality.",
+        "use_case": "Running Recovery"
+      }
+    ],
+    "qa_snippets": [
+      {
+        "question": "Is this good for endurance athletes?",
+        "answer": "Absolutely! Many marathon runners and cyclists use this for sustained energy and muscle recovery. The low carb formula won't weigh you down."
+      },
+      {
+        "question": "How much carbs per serving?",
+        "answer": "Only 3g net carbs per serving, making it perfect for those watching their carb intake."
+      }
+    ]
+  },
+  {
+    "product_id": "P002",
+    "name": "Omega-3 Fish Oil - Triple Strength",
+    "category": "Supplements",
+    "brand": "Nordic Naturals",
+    "price": 39.99,
+    "key_health_benefits": ["Heart Health", "Brain Function", "Joint Support", "Anti-Inflammatory"],
+    "dietary_attributes": ["Gluten-Free", "Non-GMO"],
+    "description": "Premium fish oil with 1,400mg of omega-3s per serving. Molecularly distilled for purity. Supports cardiovascular health, cognitive function, and reduces inflammation.",
+    "ingredients": "Fish Oil (from anchovies and sardines), EPA 650mg, DHA 450mg, Vitamin E, Gelatin Capsule",
+    "serving_size": "2 softgels",
+    "servings_per_container": 60,
+    "customer_reviews": [
+      {
+        "rating": 5,
+        "review": "Noticed reduced joint pain after 2 weeks. Great for recovery after intense workouts. No fishy aftertaste!",
+        "use_case": "Athletic Recovery"
+      },
+      {
+        "rating": 4,
+        "review": "Good quality fish oil. Helps with inflammation from running. Take it daily.",
+        "use_case": "Running"
+      }
+    ],
+    "qa_snippets": [
+      {
+        "question": "Can I take this if I'm training heavily?",
+        "answer": "Yes, omega-3s are excellent for athletes as they help reduce inflammation and support joint health during intense training."
+      }
+    ]
+  },
+  {
+    "product_id": "P003",
+    "name": "Multivitamin for Men - Daily Energy",
+    "category": "Supplements",
+    "brand": "Garden of Life",
+    "price": 34.99,
+    "key_health_benefits": ["Energy", "Immune Support", "Heart Health", "Prostate Health"],
+    "dietary_attributes": ["Whole Food Based", "Gluten-Free", "Non-GMO"],
+    "description": "Comprehensive multivitamin formulated specifically for men's health needs. Contains B-vitamins for energy, zinc for immune support, and saw palmetto for prostate health.",
+    "ingredients": "Vitamin A, C, D, E, K, B-Complex, Zinc, Selenium, Saw Palmetto, Organic Fruit & Vegetable Blend",
+    "serving_size": "2 tablets",
+    "servings_per_container": 60,
+    "customer_reviews": [
+      {
+        "rating": 4,
+        "review": "Good energy boost in the morning. Feel more alert during my workday and workouts.",
+        "use_case": "General Wellness"
+      },
+      {
+        "rating": 3,
+        "review": "Decent multivitamin but made my stomach a bit upset when taken on empty stomach. Take with food!",
+        "use_case": "Daily Health"
+      }
+    ],
+    "qa_snippets": [
+      {
+        "question": "Best time to take this?",
+        "answer": "Best taken with breakfast for optimal absorption and to avoid any stomach discomfort."
+      }
+    ]
+  },
+  {
+    "product_id": "P004",
+    "name": "Vegan BCAA - Lemon Lime",
+    "category": "Sports Nutrition",
+    "brand": "Transparent Labs",
+    "price": 44.99,
+    "key_health_benefits": ["Muscle Recovery", "Endurance", "Hydration"],
+    "dietary_attributes": ["Vegan", "Zero Sugar", "Zero Carbs", "Gluten-Free"],
+    "description": "Plant-based branched-chain amino acids in a 2:1:1 ratio. Supports muscle recovery, reduces fatigue, and enhances endurance during training. Zero calories, zero carbs.",
+    "ingredients": "Fermented Vegan BCAAs (Leucine, Isoleucine, Valine), Coconut Water Powder, Electrolytes, Natural Lemon Lime Flavor",
+    "serving_size": "1 scoop (10g)",
+    "servings_per_container": 30,
+    "customer_reviews": [
+      {
+        "rating": 5,
+        "review": "Perfect for my long runs! I sip this during my marathon training runs and it really helps with endurance. No carbs so it fits my diet perfectly. Vegan too!",
+        "use_case": "Marathon Training"
+      },
+      {
+        "rating": 5,
+        "review": "Love this for endurance training. Keeps me hydrated and reduces muscle soreness. The lemon lime flavor is refreshing.",
+        "use_case": "Endurance Sports"
+      },
+      {
+        "rating": 4,
+        "review": "Great product for vegans. Helps with recovery and I don't feel as fatigued during long training sessions.",
+        "use_case": "Athletic Performance"
+      }
+    ],
+    "qa_snippets": [
+      {
+        "question": "Can I use this during long runs?",
+        "answer": "Absolutely! Many endurance athletes use BCAAs during long training sessions to reduce fatigue and support muscle preservation."
+      },
+      {
+        "question": "Is this truly zero carb?",
+        "answer": "Yes, this formula contains zero carbs and zero sugar, making it perfect for low-carb diets."
+      }
+    ]
+  },
+  {
+    "product_id": "P005",
+    "name": "Iron Plus - Gentle Formula",
+    "category": "Supplements",
+    "brand": "Thorne",
+    "price": 19.99,
+    "key_health_benefits": ["Energy", "Oxygen Transport", "Reduces Fatigue"],
+    "dietary_attributes": ["Vegan", "Gluten-Free", "Gentle on Stomach"],
+    "description": "Highly absorbable iron supplement with vitamin C for enhanced absorption. Gentle on the stomach. Supports healthy red blood cell production and energy levels.",
+    "ingredients": "Iron (as Bisglycinate Chelate) 25mg, Vitamin C 125mg, Folate, B12",
+    "serving_size": "1 capsule",
+    "servings_per_container": 60,
+    "customer_reviews": [
+      {
+        "rating": 5,
+        "review": "My energy levels improved dramatically! I'm a runner and was always feeling tired. This helped so much with my endurance.",
+        "use_case": "Running & Energy"
+      },
+      {
+        "rating": 5,
+        "review": "Finally an iron supplement that doesn't upset my stomach. Great for vegans who might be low on iron.",
+        "use_case": "Vegan Diet"
+      },
+      {
+        "rating": 4,
+        "review": "Helped with my fatigue issues. Takes a few weeks to notice the difference but worth it.",
+        "use_case": "Energy Support"
+      }
+    ],
+    "qa_snippets": [
+      {
+        "question": "Is this good for athletes?",
+        "answer": "Yes! Athletes, especially endurance athletes, often need more iron to support oxygen transport and energy production."
+      }
+    ]
+  },
+  {
+    "product_id": "P006",
+    "name": "Collagen Peptides - Unflavored",
+    "category": "Beauty & Wellness",
+    "brand": "Vital Proteins",
+    "price": 42.99,
+    "key_health_benefits": ["Joint Support", "Skin Health", "Hair & Nails", "Bone Strength"],
+    "dietary_attributes": ["Grass-Fed", "Gluten-Free", "Paleo-Friendly"],
+    "description": "Premium grass-fed collagen peptides for joint, skin, and bone health. Easily dissolves in hot or cold liquids. Supports athletic recovery and healthy aging.",
+    "ingredients": "Bovine Collagen Peptides (Type I & III)",
+    "serving_size": "2 scoops (20g)",
+    "servings_per_container": 28,
+    "customer_reviews": [
+      {
+        "rating": 5,
+        "review": "My knee pain from running has decreased significantly. Add it to my morning coffee daily.",
+        "use_case": "Joint Health"
+      },
+      {
+        "rating": 4,
+        "review": "Good for recovery. Not vegan though, so not for everyone.",
+        "use_case": "Athletic Recovery"
+      }
+    ],
+    "qa_snippets": [
+      {
+        "question": "Is this vegan?",
+        "answer": "No, this is derived from grass-fed bovine sources. We do not currently offer a vegan collagen alternative."
+      }
+    ]
+  },
+  {
+    "product_id": "P007",
+    "name": "Pre-Workout Energy - Berry Blast",
+    "category": "Sports Nutrition",
+    "brand": "Optimum Nutrition",
+    "price": 34.99,
+    "key_health_benefits": ["Energy", "Focus", "Endurance", "Muscle Pump"],
+    "dietary_attributes": ["Gluten-Free"],
+    "description": "High-performance pre-workout formula with caffeine, beta-alanine, and citrulline. Boosts energy, focus, and endurance for intense training sessions.",
+    "ingredients": "Caffeine 200mg, Beta-Alanine, L-Citrulline, Creatine, B-Vitamins, Natural & Artificial Flavors",
+    "serving_size": "1 scoop (15g)",
+    "servings_per_container": 30,
+    "customer_reviews": [
+      {
+        "rating": 5,
+        "review": "Amazing energy boost! Great for my morning workouts. Not vegan though.",
+        "use_case": "Gym Training"
+      },
+      {
+        "rating": 3,
+        "review": "Too much caffeine for me. Made me jittery. Also has 8g carbs per serving.",
+        "use_case": "Pre-Workout"
+      }
+    ],
+    "qa_snippets": [
+      {
+        "question": "Is this vegan?",
+        "answer": "No, this product contains ingredients derived from animal sources."
+      }
+    ]
+  },
+  {
+    "product_id": "P008",
+    "name": "Electrolyte Hydration Mix - Unflavored",
+    "category": "Sports Nutrition",
+    "brand": "LMNT",
+    "price": 44.99,
+    "key_health_benefits": ["Hydration", "Electrolyte Balance", "Energy", "Muscle Function"],
+    "dietary_attributes": ["Vegan", "Keto-Friendly", "Zero Sugar", "Zero Carbs", "Gluten-Free"],
+    "description": "Science-backed electrolyte drink mix with optimal sodium, potassium, and magnesium ratios. Perfect for athletes, keto dieters, and anyone needing serious hydration support.",
+    "ingredients": "Sodium 1000mg, Potassium 200mg, Magnesium 60mg",
+    "serving_size": "1 packet (5g)",
+    "servings_per_container": 30,
+    "customer_reviews": [
+      {
+        "rating": 5,
+        "review": "Essential for my marathon training! Prevents cramping on long runs. Zero carbs is perfect for my diet. Vegan friendly too!",
+        "use_case": "Marathon Training"
+      },
+      {
+        "rating": 5,
+        "review": "Best electrolyte mix I've found. Keeps my energy up during endurance training without any sugar or carbs. Game changer for my running.",
+        "use_case": "Endurance Running"
+      },
+      {
+        "rating": 5,
+        "review": "Love this for my keto diet and training. No energy crashes, just sustained performance.",
+        "use_case": "Low Carb Athletic Performance"
+      }
+    ],
+    "qa_snippets": [
+      {
+        "question": "Good for endurance athletes?",
+        "answer": "Absolutely! The high sodium content is specifically formulated for athletes who sweat heavily during long training sessions."
+      },
+      {
+        "question": "Any carbs or sugar?",
+        "answer": "Zero carbs, zero sugar. Perfect for low-carb and keto diets."
+      }
+    ]
+  }
+]
